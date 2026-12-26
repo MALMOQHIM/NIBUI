@@ -11,7 +11,7 @@ jobs:
     timeout-minutes: 5
     steps:
       - run: |
-          curl -sSf --retry 3 https://malmoqhim.github.io/wadi-alsiraj/index.html -o i.html
+          curl -sSf --retry 3 https://malmoqhim.github.io/NIBUI/index.html -o i.html
           url=$(grep -o 'https://[a-z0-9]*\.supabase\.co' i.html | head -1)
           key=$(grep -o 'sb_publishable_[A-Za-z0-9_-]*' i.html | head -1)
           curl -sSf --retry 3 -X POST "$url/rest/v1/rpc/sj_live" -H "apikey: $key" -H 'content-type: application/json' -d '{}'
