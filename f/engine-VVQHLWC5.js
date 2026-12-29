@@ -1,0 +1,1 @@
+import{D as a,Da as d,E as f,Oa as l,Ta as h,Y as p,d as o,k as m,lb as u,n as s,sa as e,v as t,z as i}from"./F4VPFBTH.js";import{mh as r}from"./V2E2CT72.js";var x={"three.module.min":r,assets:i,config:p,fx:s,gfx:m,items:e,rig:f,shaders:o,show:l,sim:d,world:a,worlds:h,audio:u,paths:t},g=import.meta.url;export{x as default,g as url};
