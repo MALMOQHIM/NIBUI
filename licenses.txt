@@ -1,0 +1,10 @@
+NIBUI: third-party licences
+
+Instrument samples (edited and mixed for the game)
+- Salamander Grand Piano, by Alexander Holm. CC BY 3.0. https://creativecommons.org/licenses/by/3.0/
+- tonejs-instruments, by Nicholaus Brosowsky. CC BY 3.0. https://creativecommons.org/licenses/by/3.0/
+- GeneralUser GS, by S. Christian Collins.
+
+Code and fonts
+- three.js, MIT licence. https://threejs.org
+- Tajawal, by Boutros Fonts. SIL Open Font License 1.1.

@@ -1,1 +1,0 @@
-import{A as t,F as i,J as a,K as f,Ka as d,Va as l,_a as h,ca as p,d as o,p as m,s,sb as u,ya as e}from"./XNDOW5WS.js";import{mh as r}from"./V2E2CT72.js";var x={"three.module.min":r,assets:i,config:p,fx:s,gfx:m,items:e,rig:f,shaders:o,show:l,sim:d,world:a,worlds:h,audio:u,paths:t},g=import.meta.url;export{x as default,g as url};
